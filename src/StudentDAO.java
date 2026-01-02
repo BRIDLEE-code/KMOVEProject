@@ -49,7 +49,7 @@ public class StudentDAO {
     public static ArrayList<Student> getAllStudents() {
         ArrayList<Student> list = new ArrayList<>();
 
-        String sql = "SELECT name, age, job_status, batch, school FROM students WHERE display_flag = 1 ORDER BY CAST(REPLACE(batch, '기', '') AS UNSIGNED), name ASC";
+        String sql = "SELECT name, age, job_status, batch, school FROM students WHERE display_flag = 1 ORDER BY CAST(REPLACE(batch, '기', '') AS UNSIGNED)DESC, name ASC";
 
         try (
             Connection conn = DBUtil.getConnection();
