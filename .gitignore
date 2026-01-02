@@ -1,0 +1,15 @@
+# Eclipse 관련
+/.classpath
+/.project
+/.settings/
+
+# 빌드 결과물
+/bin/
+*.class
+
+# OS 관련
+Thumbs.db
+.DS_Store
+
+# 로그 파일
+*.log
